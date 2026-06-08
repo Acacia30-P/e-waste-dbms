@@ -1207,6 +1207,59 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderRecyclingTable();
   });
 
-  // Launch initial view
-  switchView('dashboard');
+  // Check Authentication Status
+  function checkAuth() {
+    const isLoggedIn = sessionStorage.getItem('eco_admin_logged_in') === 'true';
+    const loginView = document.getElementById('login-view');
+    const appContainer = document.querySelector('.app-container');
+
+    if (isLoggedIn) {
+      if (loginView) loginView.style.display = 'none';
+      if (appContainer) appContainer.style.display = 'flex';
+      
+      // Load initial dashboard stats
+      switchView('dashboard');
+    } else {
+      if (loginView) loginView.style.display = 'flex';
+      if (appContainer) appContainer.style.display = 'none';
+    }
+  }
+
+  // Bind Login Form Submission
+  document.getElementById('form-login').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const form = e.target;
+    
+    if (!form.checkValidity()) {
+      e.stopPropagation();
+      form.classList.add('was-validated');
+      return;
+    }
+
+    const user = document.getElementById('login-username').value;
+    const pass = document.getElementById('login-password').value;
+
+    // Hardcoded credentials for clean DBMS demo
+    if (user === 'admin' && pass === 'admin123') {
+      sessionStorage.setItem('eco_admin_logged_in', 'true');
+      checkAuth();
+      showToast('Welcome back, Admin!');
+    } else {
+      showToast('Invalid Username or Password.', 'danger');
+    }
+  });
+
+  // Bind Sign Out Button Click
+  document.getElementById('btn-logout').addEventListener('click', (e) => {
+    e.preventDefault();
+    sessionStorage.removeItem('eco_admin_logged_in');
+    showToast('Signed out successfully.');
+    // Reload page to clear all memory state
+    setTimeout(() => {
+      window.location.reload();
+    }, 1000);
+  });
+
+  // Check auth on page load
+  checkAuth();
 });

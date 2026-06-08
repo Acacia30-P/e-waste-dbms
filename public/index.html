@@ -79,16 +79,19 @@
           </li>
         </ul>
       </nav>
-      <div class="sidebar-footer">
+      <div class="sidebar-footer d-flex justify-content-between align-items-center">
         <div class="d-flex align-items-center">
           <div class="avatar bg-success text-white me-2">
             <i class="fa-solid fa-user-shield"></i>
           </div>
           <div>
             <h6 class="mb-0 text-white font-size-sm">Admin Portal</h6>
-            <small class="text-success-light">Database System</small>
+            <small class="text-success-light">DBMS Online</small>
           </div>
         </div>
+        <button class="btn btn-sm btn-link text-success-light p-0" id="btn-logout" title="Sign Out">
+          <i class="fa-solid fa-right-from-bracket fs-5"></i>
+        </button>
       </div>
     </aside>
 
@@ -834,6 +837,30 @@
   <!-- Toast Notification Container -->
   <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-wrapper">
     <!-- Toasts injected dynamically -->
+  </div>
+
+  <!-- Login Screen Overlay -->
+  <div class="login-wrapper" id="login-view">
+    <div class="login-card">
+      <div class="login-header mb-4">
+        <i class="fa-solid fa-leaf text-success fa-3x mb-3 animate-bounce"></i>
+        <h4>EcoCycle Portal</h4>
+        <p class="text-muted font-size-sm">Enter credentials to manage e-waste database</p>
+      </div>
+      <form id="form-login" novalidate>
+        <div class="mb-3 text-start">
+          <label for="login-username" class="form-label font-size-sm">Username</label>
+          <input type="text" class="form-control" id="login-username" required placeholder="admin">
+          <div class="invalid-feedback">Username is required.</div>
+        </div>
+        <div class="mb-3 text-start">
+          <label for="login-password" class="form-label font-size-sm">Password</label>
+          <input type="password" class="form-control" id="login-password" required placeholder="••••••••">
+          <div class="invalid-feedback">Password is required.</div>
+        </div>
+        <button type="submit" class="btn btn-success w-100 py-2">Sign In</button>
+      </form>
+    </div>
   </div>
 
   <!-- Chart.js and Bootstrap JS Bundle -->
