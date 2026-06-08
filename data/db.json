@@ -1,0 +1,236 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "name": "John Doe",
+      "address": "123 Elm St, New York, NY",
+      "phone": "555-0199",
+      "email": "john.doe@email.com"
+    },
+    {
+      "user_id": 2,
+      "name": "Jane Smith",
+      "address": "456 Oak Ave, San Francisco, CA",
+      "phone": "555-0144",
+      "email": "jane.smith@email.com"
+    },
+    {
+      "user_id": 3,
+      "name": "Alice Johnson",
+      "address": "789 Pine Rd, Seattle, WA",
+      "phone": "555-0122",
+      "email": "alice.j@email.com"
+    },
+    {
+      "user_id": 4,
+      "name": "Bob Brown",
+      "address": "101 Cedar Ln, Austin, TX",
+      "phone": "555-0133",
+      "email": "bob.brown@email.com"
+    },
+    {
+      "user_id": 5,
+      "name": "Emma Wilson",
+      "address": "202 Maple Dr, Chicago, IL",
+      "phone": "555-0177",
+      "email": "emma.w@email.com"
+    },
+    {
+      "user_id": 6,
+      "name": "Verification Tester",
+      "address": "999 Green Way",
+      "phone": "555-1234",
+      "email": "verify@example.com"
+    },
+    {
+      "user_id": 7,
+      "name": "Validation Tester",
+      "address": "100 Innovation Way",
+      "phone": "555-4321",
+      "email": "validation@example.com"
+    }
+  ],
+  "centers": [
+    {
+      "center_id": 1,
+      "center_name": "Eco-Cycle Green Center",
+      "location": "100 GreenWay Blvd, Metro City",
+      "contact_number": "555-8811"
+    },
+    {
+      "center_id": 2,
+      "center_name": "GreenEarth Depot",
+      "location": "50 Industrial Pkwy, West End",
+      "contact_number": "555-8822"
+    },
+    {
+      "center_id": 3,
+      "center_name": "Silicon Valley Recycle Hub",
+      "location": "300 Innovation Way, South Bay",
+      "contact_number": "555-8833"
+    }
+  ],
+  "items": [
+    {
+      "item_id": 1,
+      "item_name": "iPhone 11 Pro",
+      "category": "Mobile Phones",
+      "weight": 0.19
+    },
+    {
+      "item_id": 2,
+      "item_name": "MacBook Pro 16-inch",
+      "category": "Laptops",
+      "weight": 2.1
+    },
+    {
+      "item_id": 3,
+      "item_name": "Rechargeable AAA Batteries Pack",
+      "category": "Batteries",
+      "weight": 0.05
+    },
+    {
+      "item_id": 4,
+      "item_name": "UltraSharp 27-inch Monitor",
+      "category": "Monitors",
+      "weight": 5.8
+    },
+    {
+      "item_id": 5,
+      "item_name": "LaserJet Pro Printer",
+      "category": "Printers",
+      "weight": 7.5
+    },
+    {
+      "item_id": 6,
+      "item_name": "Smart TV 55-inch",
+      "category": "Televisions",
+      "weight": 16.5
+    },
+    {
+      "item_id": 7,
+      "item_name": "Standard USB Keyboard & Mouse",
+      "category": "Other Electronics",
+      "weight": 0.9
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": 1,
+      "user_id": 1,
+      "center_id": 1,
+      "item_id": 1,
+      "collection_date": "2026-05-10",
+      "quantity": 2
+    },
+    {
+      "collection_id": 2,
+      "user_id": 2,
+      "center_id": 2,
+      "item_id": 2,
+      "collection_date": "2026-05-12",
+      "quantity": 1
+    },
+    {
+      "collection_id": 3,
+      "user_id": 3,
+      "center_id": 3,
+      "item_id": 3,
+      "collection_date": "2026-05-15",
+      "quantity": 10
+    },
+    {
+      "collection_id": 4,
+      "user_id": 4,
+      "center_id": 1,
+      "item_id": 4,
+      "collection_date": "2026-05-18",
+      "quantity": 1
+    },
+    {
+      "collection_id": 5,
+      "user_id": 5,
+      "center_id": 2,
+      "item_id": 5,
+      "collection_date": "2026-05-20",
+      "quantity": 1
+    },
+    {
+      "collection_id": 6,
+      "user_id": 1,
+      "center_id": 3,
+      "item_id": 6,
+      "collection_date": "2026-05-22",
+      "quantity": 1
+    },
+    {
+      "collection_id": 7,
+      "user_id": 2,
+      "center_id": 1,
+      "item_id": 7,
+      "collection_date": "2026-05-25",
+      "quantity": 2
+    },
+    {
+      "collection_id": 8,
+      "user_id": 3,
+      "center_id": 2,
+      "item_id": 1,
+      "collection_date": "2026-06-01",
+      "quantity": 3
+    },
+    {
+      "collection_id": 9,
+      "user_id": 4,
+      "center_id": 3,
+      "item_id": 3,
+      "collection_date": "2026-06-03",
+      "quantity": 20
+    },
+    {
+      "collection_id": 10,
+      "user_id": 5,
+      "center_id": 1,
+      "item_id": 4,
+      "collection_date": "2026-06-05",
+      "quantity": 2
+    }
+  ],
+  "recycling": [
+    {
+      "recycling_id": 1,
+      "item_id": 1,
+      "center_id": 1,
+      "recycling_date": "2026-05-15",
+      "recycled_weight": 0.35
+    },
+    {
+      "recycling_id": 2,
+      "item_id": 2,
+      "center_id": 2,
+      "recycling_date": "2026-05-20",
+      "recycled_weight": 2
+    },
+    {
+      "recycling_id": 3,
+      "item_id": 4,
+      "center_id": 1,
+      "recycling_date": "2026-05-25",
+      "recycled_weight": 5.5
+    },
+    {
+      "recycling_id": 4,
+      "item_id": 6,
+      "center_id": 3,
+      "recycling_date": "2026-05-30",
+      "recycled_weight": 15
+    },
+    {
+      "recycling_id": 5,
+      "item_id": 5,
+      "center_id": 2,
+      "recycling_date": "2026-06-07",
+      "recycled_weight": 7.2
+    }
+  ]
+}
