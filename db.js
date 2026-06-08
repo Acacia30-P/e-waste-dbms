@@ -32,7 +32,8 @@ async function initializeDB() {
     console.warn('[DB WARNING] Live MySQL connection failed.');
     console.warn(`[DB WARNING] Error details: ${error.message}`);
     
-    if (process.env.DB_FALLBACK === 'true') {
+    // Enable fallback by default if the DB_FALLBACK env variable is not explicitly disabled
+    if (process.env.DB_FALLBACK === 'true' || process.env.DB_FALLBACK === undefined) {
       console.log(`[DB] Fallback is enabled. Initializing local file-based database: ${dbJsonPath}`);
       if (!fs.existsSync(dbJsonPath)) {
         console.error(`[DB ERROR] Mock file not found at ${dbJsonPath}. Please make sure it is seeded.`);
